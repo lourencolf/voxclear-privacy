@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — VoxClear</title>
+  <style>
+    :root {
+      --bg: #0b1224;
+      --card: #141c34;
+      --border: #253357;
+      --text: #f3f6ff;
+      --muted: #a6b2d4;
+      --accent: #66efda;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(145deg, #1a1c3c, var(--bg), #091d29);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      color: var(--text);
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--accent);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 8px;
+      font-size: 1.18rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: #dce3f8;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .highlight {
+      background: rgba(102, 239, 218, 0.08);
+      border: 1px solid rgba(102, 239, 218, 0.3);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 18px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — VoxClear</h1>
+    <p class="subtitle">Última atualização: Dezembro de 2026</p>
+
+    <div class="highlight">
+      <strong>Resumo direto:</strong> o <strong>VoxClear</strong> funciona <strong>100% offline</strong> no seu dispositivo. Nós <strong>não coletamos, não enviamos para servidores externos, não vendemos e não compartilhamos</strong> suas gravações de áudio, vídeos ou dados pessoais.
+    </div>
+
+    <h2>1. Dados coletados</h2>
+    <p>O VoxClear não exige cadastro, login ou conta para funcionar e <strong>não coleta dados pessoais identificáveis</strong>.</p>
+    <p>Todas as gravações, áudios extraídos de vídeos, edições, marcadores, pastas virtuais e preferências do aplicativo ficam armazenados exclusivamente no armazenamento local do seu aparelho (pasta <code>Music/VoxClear</code> e preferências locais do app).</p>
+
+    <h2>2. Permissões utilizadas e finalidade</h2>
+    <ul>
+      <li><strong>Microfone (<code>RECORD_AUDIO</code>):</strong> usada exclusivamente quando você inicia uma gravação de voz no aplicativo. O áudio é processado localmente no aparelho (incluindo a redução de ruído offline via RNNoise e o limitador de volume) e salvo apenas no seu dispositivo.</li>
+      <li><strong>Serviços em primeiro plano (<code>FOREGROUND_SERVICE_MICROPHONE</code> e <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):</strong> usados para permitir que a gravação ou a reprodução dos seus áudios continue funcionando com estabilidade quando a tela é desligada ou você alterna para outro aplicativo, exibindo sempre uma notificação visível de controle.</li>
+      <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> usada apenas para exibir os controles ativos de gravação e reprodução de áudio em segundo plano.</li>
+      <li><strong>Seleção de arquivos (vídeos e áudios):</strong> quando você escolhe um vídeo para extrair o áudio ou um áudio para limpar/unir, o aplicativo lê apenas o arquivo selecionado por você através do seletor seguro do sistema Android.</li>
+    </ul>
+
+    <h2>3. Compartilhamento de arquivos</h2>
+    <p>O VoxClear só compartilha um arquivo de áudio quando você toca explicitamente no botão de compartilhar e escolhe o aplicativo de destino (como WhatsApp ou outro app instalado no seu aparelho). Nenhuma transmissão ocorre automaticamente em segundo plano.</p>
+
+    <h2>4. Anúncios e rastreamento</h2>
+    <p>O VoxClear é <strong>livre de anúncios</strong> e não utiliza SDKs de publicidade, rastreadores comportamentais ou telemetria de terceiros.</p>
+
+    <h2>5. Contribuições voluntárias (Apoio ao desenvolvedor)</h2>
+    <p>Caso você escolha fazer uma contribuição voluntária opcional dentro do aplicativo pela Google Play Store, o pagamento é processado integralmente pelo <strong>Google Play Billing</strong>. O VoxClear não tem acesso aos dados do seu cartão, conta bancária ou informações financeiras.</p>
+
+    <h2>6. Exclusão dos seus arquivos</h2>
+    <p>Você tem controle total sobre suas gravações e pode renomeá-las ou excluí-las permanentemente a qualquer momento diretamente na tela <em>Minhas gravações</em> do aplicativo ou pelo gerenciador de arquivos do seu aparelho (em <code>Music/VoxClear</code>).</p>
+
+    <h2>7. Privacidade de crianças</h2>
+    <p>O VoxClear não coleta intencionalmente nenhum dado pessoal de crianças ou de qualquer outro usuário.</p>
+
+    <h2>8. Alterações nesta política</h2>
+    <p>Esta Política de Privacidade pode ser atualizada caso novos recursos sejam adicionados ao aplicativo. A data da última revisão estará sempre indicada no topo desta página.</p>
+
+    <h2>9. Contato</h2>
+    <p>Em caso de dúvidas, sugestões ou solicitações relacionadas à privacidade do VoxClear, entre em contato pelo e-mail: <a href="mailto:lourenco2577@gmail.com">lourenco2577@gmail.com</a>.</p>
+
+    <footer>
+      VoxClear — Gravador de voz offline com redução de ruído e editor de áudio.<br>
+      ID do pacote Android: <code>app.voxclear.recorder</code>
+    </footer>
+  </main>
+</body>
+</html>
